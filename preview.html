@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>שני כיווני עיצוב</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&family=Rubik:wght@400;500;700;800&family=Noto+Sans+Hebrew:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Heebo,Arial,sans-serif;background:#e9e6e1;color:#111}
+.intro{max-width:1240px;margin:auto;padding:28px 20px 8px}.intro h1{font-size:34px;margin:0 0 6px;font-weight:800}.intro p{margin:0;color:#555}
+.dir{max-width:1240px;margin:22px auto;padding:0 20px}.dir>h2{font-size:24px;margin:0 0 4px}.dir>p{margin:0 0 12px;color:#555}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
+.scr{border-radius:22px;overflow:hidden;box-shadow:0 10px 40px #0002;min-height:560px}
+.heb{font-family:"Noto Sans Hebrew",sans-serif}
+img{display:block}
+/* A */
+.A{background:#111114;color:#f4f2f0;padding:22px}
+.A .top{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}.A .top span{margin-inline-start:auto;font-weight:500;color:#a7a3a0;font-size:15px}
+.A .hero{margin-top:18px;border-radius:20px;background:linear-gradient(135deg,#ff5a7a,#ff9a5a);padding:22px;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;color:#1a0b10}
+.A .hero small{font-weight:700;opacity:.8}.A .hero h3{font-size:40px;line-height:1;margin:6px 0 12px;font-weight:900}
+.A .hero .big{font-size:96px;line-height:1;background:#ffffff55;border-radius:18px;padding:6px 22px}
+.A .go{background:#111114;color:#fff;border-radius:99px;padding:12px 26px;font-weight:800;display:inline-block}
+.A .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.A .t{background:#1d1d22;border-radius:16px;padding:14px}.A .t b{display:block;font-size:30px;color:#ff7a8f}.A .t span{color:#a7a3a0;font-size:14px}
+.A .bar{height:6px;background:#2c2c33;border-radius:9px;margin-top:8px}.A .bar i{display:block;height:100%;border-radius:9px;background:#ff5a7a}
+.A .q{display:flex;flex-direction:column;gap:16px;height:100%}
+.A .step{color:#ff7a8f;font-weight:800;font-size:14px}
+.A .ins{font-size:26px;font-weight:800;line-height:1.2}
+.A .word{font-size:110px;text-align:center;line-height:1.2;padding:16px 0}
+.A .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.A .o{background:#1d1d22;border-radius:18px;padding:14px;display:grid;place-items:center;border:2px solid #2c2c33}
+.A .o.ok{border-color:#5fe0a0;background:#16302a}
+.A .o img{width:90px;height:90px}
+/* B */
+.B{background:#fff;color:#0d0d0d;padding:22px;font-family:Rubik,Heebo,sans-serif}
+.B .top{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;border-bottom:2px solid #0d0d0d;padding-bottom:12px}.B .top span{margin-inline-start:auto;background:#d9ff3f;border:2px solid #0d0d0d;border-radius:99px;padding:2px 12px;font-size:14px}
+.B h3{font-size:56px;line-height:.95;margin:20px 0 6px;font-weight:800;letter-spacing:-1px}
+.B .lead{font-size:18px;color:#444;margin:0 0 16px}
+.B .row{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;border:2px solid #0d0d0d;border-radius:18px;padding:16px;box-shadow:5px 5px 0 #7b5cff}
+.B .row .big{font-size:84px;line-height:1;color:#7b5cff}
+.B .go{background:#0d0d0d;color:#fff;border-radius:12px;padding:12px 22px;font-weight:700;display:inline-block;margin-top:8px}
+.B .list{margin-top:16px;display:grid;gap:8px}.B .li{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid #ddd;padding:10px 4px;font-weight:500}.B .li em{font-style:normal;background:#efeaff;border-radius:99px;padding:2px 10px;font-size:14px}
+.B .ins{font-size:28px;font-weight:800;line-height:1.15;margin:18px 0 0}
+.B .tag{display:inline-block;background:#d9ff3f;border:2px solid #0d0d0d;border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px}
+.B .word{font-size:110px;text-align:center;line-height:1.2;padding:12px 0}
+.B .opts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.B .o{border:2px solid #0d0d0d;border-radius:16px;padding:14px;display:grid;place-items:center;background:#fff}
+.B .o.ok{box-shadow:5px 5px 0 #7b5cff;background:#f4f0ff}
+.B .o img{width:90px;height:90px}
+.note{max-width:1240px;margin:8px auto 40px;padding:0 20px;color:#666;font-size:14px}
+</style></head><body>
+<div class="intro"><h1>שני כיוונים לעיצוב החדש</h1><p>בכל כיוון: מסך הבית ומסך שאלה. התמונות כאן זמניות, ויוחלפו בצילומים אמיתיים.</p></div>
+
+<section class="dir"><h2>כיוון א: "לילה"</h2><p>כהה ואלגנטי, כמו אפליקציה של מוזיקה או של בגדים. צבע אחד חזק בגוון אלמוג.</p>
+<div class="pair">
+<div class="scr A"><div class="top">הבמה של אלה <span>★ 12</span></div>
+<div class="hero"><div><small>השיעור הבא</small><h3 class="heb">חִירִיק</h3><span class="go">להמשיך ←</span></div><div class="big heb">בִּ</div></div>
+<div class="grid"><div class="t"><b>3</b><span>שלבים שעברת</span></div><div class="t"><b>5</b><span>ימים ברצף</span></div><div class="t"><b>86%</b><span>תשובות נכונות</span></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr"><div class="t"><span class="heb" style="font-size:22px;color:#fff">קָמָץ וּפַתָּח</span><div class="bar"><i style="width:100%"></i></div></div><div class="t"><span class="heb" style="font-size:22px;color:#fff">חִירִיק</span><div class="bar"><i style="width:40%"></i></div></div><div class="t"><span class="heb" style="font-size:22px;color:#fff">אותיות סופיות</span><div class="bar"><i style="width:20%"></i></div></div><div class="t"><span class="heb" style="font-size:22px;color:#fff">פינת קריאה</span><div class="bar"><i style="width:0"></i></div></div></div>
+</div>
+<div class="scr A"><div class="q"><div class="bar" style="margin:0"><i style="width:40%"></i></div><span class="step">שאלה 4 מתוך 10</span>
+<div class="ins">קראי את המילה.<br>איזו תמונה מתאימה?</div>
+<div class="word heb">פִּיל</div>
+<div class="opts"><div class="o"><img src="img/1f34c.webp" alt=""></div><div class="o ok"><img src="img/1f418.webp" alt=""></div><div class="o"><img src="img/1f42b.webp" alt=""></div></div></div></div>
+</div></section>
+
+<section class="dir"><h2>כיוון ב: "מגזין"</h2><p>לבן ונקי עם קווים שחורים חדים, כמו מגזין מעוצב. סגול חשמלי וירוק ליים כנקודות צבע.</p>
+<div class="pair">
+<div class="scr B"><div class="top">הבמה של אלה <span>★ 12</span></div>
+<h3>היי אלה,<br>ממשיכים?</h3><p class="lead">עוד שני סבבים ועוברים לחולם.</p>
+<div class="row"><div class="big heb">בִּ</div><div><b style="font-size:24px" class="heb">חִירִיק</b><br><span style="color:#555">40% מהשלב</span><br><span class="go">להמשיך</span></div></div>
+<div class="list"><div class="li heb">קָמָץ וּפַתָּח <em>עברת ✓</em></div><div class="li heb">חִירִיק <em>40%</em></div><div class="li">אותיות סופיות <em>20%</em></div><div class="li">פינת קריאה <em>חדש</em></div></div>
+</div>
+<div class="scr B"><div class="top">שאלה 4 מתוך 10 <span>חיריק</span></div>
+<p class="ins">קראי את המילה.<br>איזו תמונה מתאימה?</p>
+<div class="word heb">פִּיל</div>
+<div class="opts"><div class="o"><img src="img/1f34c.webp" alt=""></div><div class="o ok"><img src="img/1f418.webp" alt=""></div><div class="o"><img src="img/1f42b.webp" alt=""></div></div>
+</div>
+</div></section>
+<p class="note">בשני הכיוונים: הוראה גדולה וברורה בכל מסך, מונה שאלות, כפתורים גדולים, ובלי דמויות מצוירות.</p>
+</body></html>
