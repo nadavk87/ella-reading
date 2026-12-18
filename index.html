@@ -6,7 +6,7 @@
 <title>הבמה של הקריאה</title>
 <meta name="claude:search" content="A Hebrew reading program for young children learning to decode Hebrew with nikud (vowel points) in print letters. The child hears syllables and words, matches words to pictures and builds words from syllables, vowel by vowel, with practice for final letters and look-alike letters. Calm, clean design with 3D object pictures, a small ballet-themed collection of rewards, a placement check and a parent view of progress.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Noto+Sans+Hebrew:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Rubik:wght@400;500;700;800&family=Noto+Sans+Hebrew:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#f6f2ec,#171413);--card:light-dark(#ffffff,#221e1c);--ink:light-dark(#1f1a17,#f3ede6);--soft:light-dark(#6f655d,#b3a89e);
@@ -117,6 +117,51 @@ input,select{font:inherit;font-size:18px;padding:10px 14px;border-radius:12px;bo
 .pop{animation:pop .5s ease-out}
 @keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06)}100%{transform:scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- magazine look ---- */
+:root{--bg:light-dark(#ffffff,#0e0e10);--card:light-dark(#ffffff,#16161a);--ink:light-dark(#0d0d0d,#f5f3ef);--soft:light-dark(#555,#a9a6a1);
+--edge:light-dark(#0d0d0d,#f5f3ef);--line:light-dark(#e4e1dc,#2c2c33);--acc:#7b5cff;--accbg:light-dark(#f1edff,#231c40);--lime:#d9ff3f;--ok:light-dark(#14804a,#5fe0a0);--okbg:light-dark(#e8f8ef,#123323);--sh:none}
+body{font-family:Rubik,Heebo,"Noto Sans Hebrew",Arial,sans-serif}
+header{border-bottom:2px solid var(--edge);max-width:1160px}
+header .logo{display:none}
+header h1{font-size:20px;font-weight:800}
+.stars{background:var(--lime);color:#0d0d0d;border:2px solid #0d0d0d;border-radius:99px;padding:2px 12px;font-size:15px}
+.stars svg path{fill:#0d0d0d}
+.hb{color:var(--ink);font-weight:500}.hb:hover{background:var(--accbg)}
+.card{border:2px solid var(--edge);border-radius:20px;box-shadow:none}
+.hello{font-size:clamp(40px,6vw,64px);line-height:.98;font-weight:800;letter-spacing:-1px;margin:22px 0 6px}
+.lead{font-size:19px;color:var(--soft);margin:0 0 18px}
+.card.next{box-shadow:6px 6px 0 var(--acc)}
+.next .big{background:var(--accbg);color:var(--acc)}
+h2{font-weight:800;letter-spacing:-.5px}
+h3{font-size:24px;font-weight:800;margin:34px 0 10px;padding-bottom:8px;border-bottom:2px solid var(--edge)}
+.btn{border-radius:12px;font-weight:700}
+.btn.acc{background:var(--ink);color:var(--bg)}
+.btn.alt{box-shadow:inset 0 0 0 2px var(--edge)}
+.bar{background:var(--line)}.bar i{background:var(--acc)}
+.list{gap:0}
+.li{background:transparent;box-shadow:none;border-radius:0;border-bottom:1.5px solid var(--line);padding:14px 6px}
+.li:hover:not([disabled]){box-shadow:none;background:var(--accbg)}
+.li[disabled]{outline:0;opacity:.4}
+.li .s{color:var(--acc)}
+.li .st{background:var(--accbg);border-radius:99px;padding:3px 12px;color:var(--ink);font-weight:500}
+.li .st.d{background:var(--lime);color:#0d0d0d;border:1.5px solid #0d0d0d}
+.tile{border:2px solid var(--edge);box-shadow:none;border-radius:18px}.tile:hover{box-shadow:5px 5px 0 var(--acc)}
+.shelf div{background:var(--accbg);border-radius:14px}
+.instr{font-size:clamp(24px,3.4vw,30px);font-weight:800;line-height:1.2;justify-content:flex-start;text-align:start}
+.qtag{display:inline-block;background:var(--lime);color:#0d0d0d;border:2px solid #0d0d0d;border-radius:99px;padding:1px 12px;font-weight:700;font-size:14px}
+.spk{background:var(--accbg)}.spk svg{fill:var(--acc)}.spk.huge{background:var(--acc)}
+.opt,.lopt,.chip{background:var(--card);box-shadow:none;border:2px solid var(--edge);border-radius:16px}
+.opt:hover:not([disabled]),.chip:hover{box-shadow:5px 5px 0 var(--acc);transform:translate(-2px,-2px)}
+.opt.right,.lopt.right{box-shadow:5px 5px 0 var(--ok);background:var(--okbg);border-color:var(--ok)}
+.opt.wrong,.lopt.wrong{opacity:.3;box-shadow:none}
+.lopt .choose{background:var(--ink);color:var(--bg)}
+.slot{border:2px dashed var(--edge)}.slot.f{border:2px solid var(--acc);background:var(--accbg)}
+.x{border:2px solid var(--edge);color:var(--ink)}
+.top .bar{height:8px}
+.seg button{box-shadow:inset 0 0 0 2px var(--edge)}
+.stats div{background:transparent;border:2px solid var(--edge)}
+.chipw{background:var(--accbg)}
 </style>
 </head>
 <body>
@@ -416,10 +461,12 @@ function lvRow(l){const st=S.lv[l.id],u=unlocked(l),d=done(l.id),pct=Math.min(10
 function home(){
  busy=false;setHeader();const nx=nextLevel(),st=S.lv[nx.id],pct=Math.min(100,Math.round(st.p/GOAL*100));
  const got=ALL.map(l=>done(l.id));
- app.innerHTML=`<section class="hero">
+ app.innerHTML=`<h2 class="hello">הַיּי ${esc(S.kid)},<br>מַמְשִׁיכוֹת?</h2>
+ <p class="lead">${pct?'עוֹד קְצָת וְעוֹבְרִים אֶת הַשָּׁלָב.':'הַשִּׁעוּר הַבָּא מְחַכֶּה לָךְ.'}</p>
+ <section class="hero">
   <div class="card next">
    <span class="big r">${nx.big}</span>
-   <div><p class="lbl">שָׁלוֹם ${esc(S.kid)}! הַשִּׁעוּר הַבָּא שֶׁלָּךְ</p>
+   <div><p class="lbl">הַשִּׁעוּר הַבָּא</p>
    <h2>${nx.name}</h2>
    <div class="bar" style="margin:12px 0 6px"><i style="width:${pct}%"></i></div>
    <p class="lbl">${pct}% מֵהַשָּׁלָב</p>
@@ -479,7 +526,7 @@ function ask(){
   case 'complete':target=(q.pic?IMG(q.pic,'pic'):'')+`<span class="word r">${q.stem}<span class="miss">מ</span></span>`;opts=txtOpts();break;
  }
  const pct=Math.round(s.i/s.qs.length*100);
- app.innerHTML=`<div class="play"><div class="top"><button class="x" id="quit" aria-label="יְצִיאָה">×</button><span class="bar"><i style="width:${pct}%"></i></span><span class="note">${s.i+1}/${s.qs.length}</span></div>
+ app.innerHTML=`<div class="play"><div class="top"><button class="x" id="quit" aria-label="יְצִיאָה">×</button><span class="bar"><i style="width:${pct}%"></i></span><span class="qtag">שְׁאֵלָה ${s.i+1} מִתּוֹךְ ${s.qs.length}</span></div>
  <div class="card">
  <div class="instr"><span>${INS[q.type]}</span><button class="spk" id="ins" aria-label="הַקְרָאַת הַהוֹרָאָה">${SPK}</button></div>
  <div class="target">${target}</div>
